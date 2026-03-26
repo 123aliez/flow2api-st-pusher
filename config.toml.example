@@ -1,0 +1,14 @@
+# 远程 flow2api 地址和连接 Token
+flow2api_url = "https://your-flow2api-host"
+connection_token = "<your_connection_token>"
+
+# Chrome 配置
+chrome_binary = "/usr/bin/google-chrome"
+chrome_port = 9223
+chrome_profile_dir = "/var/lib/flow2api-st-pusher/chrome-profile"
+display = ":103"
+start_url = "https://labs.google/fx/vi/tools/flow"
+log_file = "/var/log/flow2api-st-pusher-chrome.log"
+
+# 刷新间隔（分钟）
+refresh_interval_minutes = 5
